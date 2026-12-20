@@ -1,6 +1,6 @@
 # k-vision-stereo
 
-K1789 · 双目深度 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1789 · 双目深度 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 双目立体视觉三角测距深度映射器 Z = f * B / d，跳过零/负视差无效像素并按深度范围裁剪。
 
@@ -11,7 +11,7 @@ K1789 · 双目深度 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vision_stereo;`：
 
 ```sh
-k add kense-labs/k-vision-stereo --version "^0.1.0"
+k add kense-labs/k-vision-stereo --version "^0.1.1"
 k lock
 k audit
 ```
