@@ -1,7 +1,7 @@
 namespace vision_stereo;
 
 import std;
-import .internal.core;
+import .internal.vision_stereo_core;
 
 struct DepthResult {
     ok:            bool    = false,
@@ -24,7 +24,7 @@ fn depth_map(disparities: const f64[:], focal: f64, baseline: f64, min_disp: f64
     var out = DepthResult { ok: true, rc: 0, .. };
     for i in 0..n {
         if disparities[i] >= min_disp {
-            out.depths[i] = core::triangulate(focal, baseline, disparities[i]);
+            out.depths[i] = vision_stereo_core::triangulate(focal, baseline, disparities[i]);
             out.valid_count += 1;
         } else {
             out.depths[i] = 0.0;
